@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Insumos | Mediconect</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-clinical sticky-top py-3">
+    <div class="container">
+      <a class="navbar-brand fs-4 fw-bold text-dark" href="index.html">
+        <i class="bi bi-heart-pulse-fill text-primary me-1"></i>Medi<span class="brand-accent">conect</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-medium">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active text-primary" href="catalogo.html">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="producto.html">Paquetes y Planes</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Quiénes Somos</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Ayuda y Contacto</a></li>
+        </ul>
+        <div class="ms-lg-3">
+          <a href="cuenta.html" class="btn btn-outline-primary btn-sm px-3">
+            <i class="bi bi-person-circle me-1"></i>Mi Cuenta
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="bg-white border-bottom py-4">
+    <div class="container">
+      <h1 class="fw-bold h2 mb-1">Catálogo de Insumos Médicos</h1>
+      <p class="text-muted mb-0">Filtra por especialidad clínica o busca por clave y nombre de producto.</p>
+    </div>
+  </section>
+
+  <main class="container py-5">
+    <div class="row g-4">
+      <aside class="col-lg-3">
+        <div class="bg-white p-4 rounded-3 border">
+          <h5 class="fw-bold mb-3"><i class="bi bi-funnel me-2 text-primary"></i>Especialidad</h5>
+          <div class="list-group list-group-flush mb-4" id="specialtyFilters">
+            <button type="button" class="list-group-item list-group-item-action active" data-filter="todos">Todas las especialidades</button>
+            <button type="button" class="list-group-item list-group-item-action" data-filter="general">Medicina General</button>
+            <button type="button" class="list-group-item list-group-item-action" data-filter="odontologia">Odontología</button>
+            <button type="button" class="list-group-item list-group-item-action" data-filter="quirurgico">Quirúrgico y Curación</button>
+            <button type="button" class="list-group-item list-group-item-action" data-filter="diagnostico">Diagnóstico y Laboratorio</button>
+          </div>
+
+          <h6 class="fw-bold mb-2">Certificaciones</h6>
+          <div class="form-check small mb-1">
+            <input class="form-check-input" type="checkbox" checked id="certCofepris">
+            <label class="form-check-label" for="certCofepris">Registro Sanitario COFEPRIS</label>
+          </div>
+          <div class="form-check small">
+            <input class="form-check-input" type="checkbox" checked id="certIso">
+            <label class="form-check-label" for="certIso">Norma ISO 13485</label>
+          </div>
+        </div>
+      </aside>
+
+      <div class="col-lg-9">
+        <div class="input-group mb-4 shadow-sm">
+          <span class="input-group-text bg-white border-end-0"><i class="bi bi-search text-muted"></i></span>
+          <input type="text" id="searchInput" class="form-control border-start-0" placeholder="Buscar guantes, jeringas, suturas, cubrebocas...">
+        </div>
+
+        <div class="row g-4" id="productGrid">
+          <!-- Producto 1 -->
+          <div class="col-md-6 col-xl-4 product-item" data-category="general">
+            <div class="card card-clinical h-100 bg-white overflow-hidden">
+              <img src="img/cubrebocas.jpg"
+                   onerror="this.src='https://images.unsplash.com/photo-1586942593568-29361efcd571?auto=format&fit=crop&w=600&q=80'"
+                   class="product-img-top" alt="Cubrebocas Tricapa">
+              <div class="card-body">
+                <span class="badge badge-certified mb-2">Medicina General</span>
+                <h6 class="fw-bold">Cubrebocas Tricapa Plisado Termosellado (Caja c/50)</h6>
+                <p class="small text-muted">Eficiencia de filtración bacteriana >98%. Ajuste nasal moldeable.</p>
+                <p class="fw-bold text-primary mb-0">$89.00 MXN <small class="text-muted fw-normal">/ caja</small></p>
+              </div>
+              <div class="card-footer bg-white border-top-0 pb-3">
+                <a href="producto.html" class="btn btn-outline-primary btn-sm w-100">Seleccionar Volumen</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Producto 2 -->
+          <div class="col-md-6 col-xl-4 product-item" data-category="odontologia">
+            <div class="card card-clinical h-100 bg-white overflow-hidden">
+              <img src="img/anestesia.jpg"
+                   onerror="this.src='https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=600&q=80'"
+                   class="product-img-top" alt="Insumos Odontología">
+              <div class="card-body">
+                <span class="badge badge-certified mb-2">Odontología</span>
+                <h6 class="fw-bold">Anestesia Dental Lidocaína 2% con Epinefrina (Caja c/50)</h6>
+                <p class="small text-muted">Cartuchos de vidrio siliconizado de 1.8 ml, esterilización terminal.</p>
+                <p class="fw-bold text-primary mb-0">$420.00 MXN <small class="text-muted fw-normal">/ caja</small></p>
+              </div>
+              <div class="card-footer bg-white border-top-0 pb-3">
+                <a href="producto.html" class="btn btn-outline-primary btn-sm w-100">Seleccionar Volumen</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Producto 3 -->
+          <div class="col-md-6 col-xl-4 product-item" data-category="quirurgico">
+            <div class="card card-clinical h-100 bg-white overflow-hidden">
+              <img src="img/gasas.jpg"
+                   onerror="this.src='https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&w=600&q=80'"
+                   class="product-img-top" alt="Gasa Estéril">
+              <div class="card-body">
+                <span class="badge badge-certified mb-2">Quirúrgico y Curación</span>
+                <h6 class="fw-bold">Gasa Estéril Tejida 10x10 cm (Caja c/100 sobres)</h6>
+                <p class="small text-muted">100% algodón absorbente, doblada a 12 capas, libre de pelusa.</p>
+                <p class="fw-bold text-primary mb-0">$310.00 MXN <small class="text-muted fw-normal">/ caja</small></p>
+              </div>
+              <div class="card-footer bg-white border-top-0 pb-3">
+                <a href="producto.html" class="btn btn-outline-primary btn-sm w-100">Seleccionar Volumen</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Producto 4 -->
+          <div class="col-md-6 col-xl-4 product-item" data-category="diagnostico">
+            <div class="card card-clinical h-100 bg-white overflow-hidden">
+              <img src="img/tubos-lab.jpg"
+                   onerror="this.src='https://images.unsplash.com/photo-1579165466741-7f35e4755660?auto=format&fit=crop&w=600&q=80'"
+                   class="product-img-top" alt="Tubos Vacutainer">
+              <div class="card-body">
+                <span class="badge badge-certified mb-2">Diagnóstico y Lab</span>
+                <h6 class="fw-bold">Tubos Vacutainer EDTA K2 Tapa Lila 4ml (Gradilla c/100)</h6>
+                <p class="small text-muted">Para determinaciones hematológicas en sangre total. Sellado al vacío.</p>
+                <p class="fw-bold text-primary mb-0">$365.00 MXN <small class="text-muted fw-normal">/ gradilla</small></p>
+              </div>
+              <div class="card-footer bg-white border-top-0 pb-3">
+                <a href="producto.html" class="btn btn-outline-primary btn-sm w-100">Seleccionar Volumen</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Producto 5 -->
+          <div class="col-md-6 col-xl-4 product-item" data-category="quirurgico">
+            <div class="card card-clinical h-100 bg-white overflow-hidden">
+              <img src="img/suturas.jpg"
+                   onerror="this.src='https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=600&q=80'"
+                   class="product-img-top" alt="Sutura Quirúrgica">
+              <div class="card-body">
+                <span class="badge badge-certified mb-2">Quirúrgico y Curación</span>
+                <h6 class="fw-bold">Sutura Nylon Monofilamento 3-0 Aguja Reverso Cortante</h6>
+                <p class="small text-muted">Hebra de 45 cm, alta resistencia tensil y mínima reacción tisular.</p>
+                <p class="fw-bold text-primary mb-0">$540.00 MXN <small class="text-muted fw-normal">/ caja</small></p>
+              </div>
+              <div class="card-footer bg-white border-top-0 pb-3">
+                <a href="producto.html" class="btn btn-outline-primary btn-sm w-100">Seleccionar Volumen</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Producto 6 -->
+          <div class="col-md-6 col-xl-4 product-item" data-category="general">
+            <div class="card card-clinical h-100 bg-white overflow-hidden">
+              <img src="img/guantes-nitrilo.jpg"
+                   onerror="this.src='https://images.unsplash.com/photo-1584483766114-2cea6facdf57?auto=format&fit=crop&w=600&q=80'"
+                   class="product-img-top" alt="Guantes Nitrilo Azul">
+              <div class="card-body">
+                <span class="badge badge-certified mb-2">Medicina General</span>
+                <h6 class="fw-bold">Guantes de Nitrilo Azul sin Polvo (Caja c/100)</h6>
+                <p class="small text-muted">Resistentes a químicos y perforaciones. Tallas CH, M y G.</p>
+                <p class="fw-bold text-primary mb-0">$185.00 MXN <small class="text-muted fw-normal">/ caja</small></p>
+              </div>
+              <div class="card-footer bg-white border-top-0 pb-3">
+                <a href="producto.html" class="btn btn-outline-primary btn-sm w-100">Seleccionar Volumen</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-clinical py-4 mt-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <span class="fw-bold fs-5 text-white">Mediconect</span>
+          <p class="small mb-0 mt-1">Plataforma B2B de abastecimiento de insumos médicos para clínicas y consultorios.</p>
+        </div>
+        <div class="col-md-6 text-md-end mt-3 mt-md-0 small">
+          <a href="nosotros.html" class="text-light text-decoration-none me-3">Normatividad</a>
+          <a href="contacto.html" class="text-light text-decoration-none me-3">Soporte Comercial</a>
+          <a href="cuenta.html" class="text-light text-decoration-none">Portal Clientes</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const filterButtons = document.querySelectorAll('#specialtyFilters button');
+    const searchInput = document.getElementById('searchInput');
+    const products = document.querySelectorAll('.product-item');
+    let activeCategory = 'todos';
+
+    function filterProducts() {
+      const term = searchInput.value.toLowerCase();
+      products.forEach(item => {
+        const matchesCat = activeCategory === 'todos' || item.dataset.category === activeCategory;
+        const matchesText = item.textContent.toLowerCase().includes(term);
+        item.style.display = (matchesCat && matchesText) ? 'block' : 'none';
+      });
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeCategory = btn.dataset.filter;
+        filterProducts();
+      });
+    });
+
+    searchInput.addEventListener('input', filterProducts);
+  </script>
+</body>
+</html>

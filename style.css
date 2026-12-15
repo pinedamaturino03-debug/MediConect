@@ -1,0 +1,74 @@
+:root {
+  --clinical-primary: #0d6efd;
+  --clinical-dark: #0a365c;
+  --clinical-teal: #008080;
+  --clinical-bg: #f4f8fb;
+  --clinical-border: #dce7f2;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--clinical-bg);
+  color: #212529;
+}
+
+.navbar-clinical {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--clinical-border);
+}
+
+.brand-accent {
+  color: var(--clinical-teal);
+  font-weight: 700;
+}
+
+.hero-clinical {
+  background: linear-gradient(135deg, var(--clinical-dark) 0%, var(--clinical-teal) 100%);
+  color: #ffffff;
+  padding: 4.5rem 0;
+}
+
+.card-clinical {
+  border: 1px solid var(--clinical-border);
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-clinical:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(10, 54, 92, 0.08);
+}
+
+.badge-certified {
+  background-color: #e6f4f1;
+  color: var(--clinical-teal);
+  border: 1px solid #b8e0d8;
+}
+
+.footer-clinical {
+  background-color: var(--clinical-dark);
+  color: #d9e6f2;
+}
+/* Estilos para imágenes clínicas */
+.product-img-top {
+  height: 190px;
+  width: 100%;
+  object-fit: cover;
+  border-bottom: 1px solid var(--clinical-border);
+}
+
+.hero-img {
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+  object-fit: cover;
+  max-height: 360px;
+  width: 100%;
+}
+
+.product-detail-img {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid var(--clinical-border);
+}
